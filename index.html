@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>先輩マッチ｜総合型選抜・推薦入試特化の個人契約家庭教師マッチング</title>
+  <meta name="description" content="志望校・学部・入試方式までまったく同じ試験を突破した大学生の先輩と直接つながれる。入会金・授業料の中抜きなし、紹介料3,000円（税込）のみの総合型選抜特化マッチングサービス。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #ffffff;
+      --bg-ice: #f3f8fd;
+      --bg-ice-deep: #e6f1fc;
+      --bg-card: #ffffff;
+      --primary: #0b4f9f;
+      --primary-dark: #073873;
+      --accent: #1e88e5;
+      --accent-soft: #e8f3fe;
+      --teal: #0d9488;
+      --teal-soft: #e6f7f5;
+      --text-main: #1a2536;
+      --text-sub: #4b5a70;
+      --text-muted: #78869b;
+      --border: #dce7f3;
+      --border-strong: #bfd4eb;
+      --shadow-sm: 0 4px 14px rgba(11, 79, 159, 0.05);
+      --shadow-md: 0 10px 28px rgba(11, 79, 159, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+      --max-w: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-base);
+      line-height: 1.75;
+      letter-spacing: 0.02em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .en-font {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      box-shadow: 0 4px 10px rgba(30, 136, 229, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+    }
+
+    .brand-sub {
+      font-size: 10px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      padding: 8px 14px;
+      border-radius: var(--radius-full);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-sub);
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-ice);
+      color: var(--primary);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--primary);
+    }
+
+    .nav-btn.tutor-pill {
+      margin-left: 6px;
+      border: 1.5px solid var(--primary);
+      color: var(--primary);
+      background: #fff;
+    }
+
+    .nav-btn.tutor-pill:hover,
+    .nav-btn.tutor-pill.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: var(--bg-ice);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .nav-mobile-drawer {
+      display: none;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px 20px;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .nav-mobile-drawer.open {
+      display: flex;
+    }
+
+    .nav-mobile-drawer .nav-btn {
+      text-align: left;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+
+    /* Top Tutor Banner */
+    .tutor-top-banner {
+      background: linear-gradient(90deg, #0b4f9f 0%, #1976d2 100%);
+      color: #fff;
+      padding: 11px 16px;
+    }
+
+    .tutor-top-banner-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .banner-badge {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 2px 10px;
+      border-radius: var(--radius-full);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .banner-link-btn {
+      background: #fff;
+      color: var(--primary);
+      border: none;
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .banner-link-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Views */
+    .page-view {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 85% 20%, #e1f0ff 0%, #f5f9fe 48%, #ffffff 100%);
+      padding: 64px 0 72px;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      color: var(--primary);
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700;
+      line-height: 1.42;
+      color: var(--text-main);
+      margin-bottom: 18px;
+    }
+
+    .hero-title .highlight {
+      color: var(--primary);
+      background: linear-gradient(transparent 62%, #d4e8ff 62%);
+      padding: 0 2px;
+    }
+
+    .hero-desc {
+      font-size: 15.5px;
+      color: var(--text-sub);
+      margin-bottom: 30px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      color: #fff;
+      border: none;
+      padding: 15px 28px;
+      border-radius: var(--radius-full);
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: 0 6px 18px rgba(11, 79, 159, 0.24);
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(11, 79, 159, 0.32);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+      padding: 14px 26px;
+      border-radius: var(--radius-full);
+      font-size: 15px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-ice);
+    }
+
+    .hero-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .hero-card-price {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero-card-price span {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .hero-card-list {
+      list-style: none;
+      border-top: 1px dashed var(--border-strong);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .check-icon {
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Section Common */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-ice {
+      background-color: var(--bg-ice);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .section-en {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .section-subtitle {
+      font-size: 14.5px;
+      color: var(--text-sub);
+      margin-top: 10px;
+    }
+
+    /* Feature Cards */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .feature-num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      margin-bottom: 12px;
+    }
+
+    .feature-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .feature-text {
+      font-size: 14.5px;
+      color: var(--text-sub);
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 14px;
+    }
+
+    .comp-table th,
+    .comp-table td {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .comp-table th:first-child,
+    .comp-table td:first-child {
+      text-align: left;
+      font-weight: 700;
+      background: #fafcff;
+      width: 24%;
+    }
+
+    .comp-table thead th {
+      background: var(--bg-ice);
+      color: var(--text-sub);
+      font-weight: 700;
+    }
+
+    .comp-table thead th.col-ours {
+      background: var(--primary);
+      color: #fff;
+      font-size: 15px;
+    }
+
+    .comp-table td.col-ours {
+      background: #f6faff;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .step-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+      margin-bottom: 10px;
+    }
+
+    .step-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .step-desc {
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: #fff;
+      border: none;
+      padding: 18px 22px;
+      text-align: left;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .faq-q-prefix {
+      color: var(--accent);
+      font-weight: 700;
+      margin-right: 8px;
+    }
+
+    .faq-icon {
+      font-size: 18px;
+      color: var(--primary);
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 22px 20px;
+      font-size: 14.5px;
+      color: var(--text-sub);
+      border-top: 1px solid var(--bg-ice);
+      padding-top: 14px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Directory / Board Sub-Header & Filters */
+    .page-banner {
+      background: linear-gradient(180deg, var(--bg-ice) 0%, #ffffff 100%);
+      padding: 44px 0 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-banner-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .filter-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin: 28px 0 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .filter-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+
+    .filter-field input,
+    .filter-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-main);
+      background: #fff;
+    }
+
+    .filter-field input:focus,
+    .filter-field select:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.12);
+    }
+
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .sample-notice {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff8e6;
+      border: 1px solid #f5d487;
+      color: #8a5a00;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Profile & Board Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 64px;
+    }
+
+    .profile-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .profile-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--bg-ice-deep);
+    }
+
+    .id-copy-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .id-badge {
+      font-family: 'Plus Jakarta Sans', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .copy-id-btn {
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      color: var(--text-sub);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .copy-id-btn:hover {
+      background: var(--bg-ice);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .copy-id-btn.copied {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .meta-badges {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .verified-badge {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid #99e2d8;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+    }
+
+    .date-badge {
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--bg-ice);
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+    }
+
+    .card-heading {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+
+    .card-sub-heading {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .card-specs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      background: var(--bg-ice);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+    }
+
+    .spec-row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .spec-label {
+      color: var(--text-muted);
+      font-weight: 600;
+      min-width: 84px;
+      flex-shrink: 0;
+    }
+
+    .spec-val {
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    .tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tag-chip {
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+    }
+
+    .card-pr {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      white-space: pre-line;
+    }
+
+    .card-action-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 18px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      transition: background 0.2s ease;
+      text-align: center;
+    }
+
+    .card-action-link:hover {
+      background: var(--primary-dark);
+    }
+
+    .card-action-hint {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 6px;
+    }
+
+    /* Legal Page */
+    .legal-box {
+      max-width: 860px;
+      margin: 40px auto 72px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .legal-section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+      margin-bottom: 18px;
+    }
+
+    .legal-list {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--text-sub);
+      margin-bottom: 36px;
+    }
+
+    .tokushoho-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .tokushoho-table th,
+    .tokushoho-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .tokushoho-table th {
+      width: 30%;
+      background: var(--bg-ice);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0b2240;
+      color: #cbd8ea;
+      padding: 48px 0 32px;
+      font-size: 13.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: #cbd8ea;
+      font-size: 13.5px;
+      padding: 0;
+    }
+
+    .footer-link-btn:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: #8fa4c2;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1a2536;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: var(--radius-full);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 999;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Loading & Empty */
+    .state-box {
+      text-align: center;
+      padding: 48px 20px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text-sub);
+      margin-bottom: 48px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filter-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-desktop {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-block;
+      }
+      .features-grid,
+      .cards-grid,
+      .steps-grid,
+      .filter-grid {
+        grid-template-columns: 1fr;
+      }
+      .legal-box {
+        padding: 24px 18px;
+      }
+      .tokushoho-table th,
+      .tokushoho-table td {
+        display: block;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand" onclick="navigateTo('home')">
+        <div class="brand-mark">先</div>
+        <div class="brand-text">
+          <span class="brand-name">先輩マッチ</span>
+          <span class="brand-sub">総合型選抜・推薦入試特化 個人契約マッチング</span>
+        </div>
+      </div>
+
+      <nav class="nav-desktop" aria-label="メインメニュー">
+        <button class="nav-btn active" data-nav="home" onclick="navigateTo('home')">トップ・仕組み</button>
+        <button class="nav-btn" data-nav="tutors" onclick="navigateTo('tutors')">講師一覧を探す</button>
+        <button class="nav-btn" data-nav="board" onclick="navigateTo('board')">生徒募集掲示板</button>
+        <button class="nav-btn" data-nav="legal" onclick="navigateTo('legal')">利用規約・特商法表記</button>
+        <button class="nav-btn tutor-pill" data-nav="for-tutors" onclick="navigateTo('for-tutors')">大学生講師の方へ</button>
+      </nav>
+
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">メニュー</button>
+    </div>
+
+    <div class="nav-mobile-drawer" id="mobileDrawer">
+      <button class="nav-btn active" data-nav="home" onclick="navigateTo('home')">トップ・仕組み</button>
+      <button class="nav-btn" data-nav="tutors" onclick="navigateTo('tutors')">講師一覧を探す</button>
+      <button class="nav-btn" data-nav="board" onclick="navigateTo('board')">生徒募集掲示板</button>
+      <button class="nav-btn" data-nav="for-tutors" onclick="navigateTo('for-tutors')">大学生講師の方へ（登録・応募）</button>
+      <button class="nav-btn" data-nav="legal" onclick="navigateTo('legal')">利用規約・特商法表記</button>
+    </div>
+  </header>
+
+  <!-- Prominent Top Banner for University Students -->
+  <div class="tutor-top-banner">
+    <div class="tutor-top-banner-inner">
+      <span class="banner-badge">大学生の方へ</span>
+      <span>あなたの総合型選抜の合格経験を活かして家庭教師になりませんか？（登録無料・授業料中抜き0%）</span>
+      <button class="banner-link-btn" onclick="navigateTo('for-tutors')">講師募集・登録はこちら →</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 1: HOME (生徒・保護者向けトップ)
+       ========================================================= -->
+  <main id="view-home" class="page-view active">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">総合型選抜・学校推薦型選抜に特化</div>
+          <h1 class="hero-title">
+            志望校・学部・入試方式まで<br />
+            <span class="highlight">「まったく同じ試験」を突破した先輩</span>と<br />
+            直接つながれる。
+          </h1>
+          <p class="hero-desc">
+            志望理由書、探究テーマ設定、小論文、面接・プレゼン対策まで。あなたが受ける試験と同じ入試を実際に突破した大学生の先輩から、1対1でリアルな合格ノウハウを教われます。高額な入会金や授業料の中抜きは一切ありません。
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary" onclick="navigateTo('tutors')">講師一覧を見る →</button>
+            <a class="btn-secondary" href="https://docs.google.com/forms/d/e/1FAIpQLScFVX8NuJV5s3ydJYfPwN47HySS2WStWdua_PdCj-i8zWMiyg/viewform" target="_blank" rel="noopener noreferrer">無料で募集を投稿する ↗</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-label en-font">SIMPLE &amp; FAIR PRICING</div>
+          <div class="hero-card-price">3,000円<span>（税込・成約時のみ）</span></div>
+          <ul class="hero-card-list">
+            <li><span class="check-icon">✓</span><span>入会金・月会費・授業料マージン <strong>0円</strong></span></li>
+            <li><span class="check-icon">✓</span><span>講師の閲覧・オファー・掲示板投稿は<strong>無料</strong></span></li>
+            <li><span class="check-icon">✓</span><span>講師の指導承諾後にのみ紹介料をお支払い</span></li>
+            <li><span class="check-icon">✓</span><span>授業料は講師へ直接支払い（時給目安 2,000〜4,000円）</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4 Strengths -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">WHY SENPAI MATCH</span>
+          <h2 class="section-title">「先輩マッチ」が選ばれる4つの理由</h2>
+          <p class="section-subtitle">大手専門塾や一般の家庭教師センターとは異なる、個人契約マッチングならではの強み</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-num en-font">POINT 01</span>
+            <h3 class="feature-title">自分が受けるのと「まったく同じ試験」の合格者とつながれる</h3>
+            <p class="feature-text">
+              総合型選抜・推薦入試は、大学や学部、入試方式によって評価基準も対策もまったく異なります。先輩マッチなら、志望校・学部・入試方式が一致する先輩を探して直接指導を受けられるため、ネットや一般の塾では得られないピンポイントな対策が可能です。
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-num en-font">POINT 02</span>
+            <h3 class="feature-title">入会金・月会費・授業料の中抜きゼロ（紹介料3,000円のみ）</h3>
+            <p class="feature-text">
+              一般的な専門塾や家庭教師センターと違い、高額な入会金や毎月の授業料マージンは一切かかりません。授業料は講師への直接支払いのみのため、ご家庭の負担を抑えつつ質の高い指導を受けられます。
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-num en-font">POINT 03</span>
+            <h3 class="feature-title">「マッチング成立後」のお支払いだから無駄がない</h3>
+            <p class="feature-text">
+              講師一覧の閲覧、オファー申請、募集掲示板への投稿はすべて無料です。講師から「指導可能」の承諾が取れた後にのみ紹介料3,000円（税込）をお支払いいただくため、マッチング不成立で費用が発生することはありません。
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-num en-font">POINT 04</span>
+            <h3 class="feature-title">「指名オファー」と「募集掲示板」の2通りで探せる</h3>
+            <p class="feature-text">
+              条件に合う先生を一覧から選んでオファーする方法と、志望校や希望条件を掲示板に投稿して先生からの立候補を待つ方法の両方を使えます。単発の書類添削や面接練習だけの相談も可能です。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section section-ice">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">COMPARISON</span>
+          <h2 class="section-title">他サービスとの料金・特徴比較</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th class="col-ours">先輩マッチ</th>
+                <th>総合型選抜専門塾</th>
+                <th>一般の家庭教師センター</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>初期費用・紹介料</td>
+                <td class="col-ours">3,000円（税込・成約時のみ）</td>
+                <td>入会金 3万〜5万円前後</td>
+                <td>入会金・管理費 2万〜4万円前後</td>
+              </tr>
+              <tr>
+                <td>毎月の授業料</td>
+                <td class="col-ours">講師への直接支払いのみ<br /><small style="font-weight:500;">（目安：時給2,000〜4,000円）</small></td>
+                <td>月額 5万〜10万円以上</td>
+                <td>仲介手数料が上乗せされる</td>
+              </tr>
+              <tr>
+                <td>総合型選抜の専門性</td>
+                <td class="col-ours">◎ 同じ入試方式の合格者を選べる</td>
+                <td>◎</td>
+                <td>△ 一般受験対策が中心</td>
+              </tr>
+              <tr>
+                <td>指導の柔軟さ</td>
+                <td class="col-ours">◎ 単発・添削のみ・相談も可</td>
+                <td>△ カリキュラム固定</td>
+                <td>○</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">FLOW</span>
+          <h2 class="section-title">ご利用の流れ（生徒・保護者の方）</h2>
+          <p class="section-subtitle">オファー・募集投稿は無料。講師の承諾が取れた後にお手続きを進めます</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 01</span>
+            <h3 class="step-title">先生を探す または 募集を投稿（無料）</h3>
+            <p class="step-desc">「講師一覧」から気になる先生にオファーを送るか、「生徒募集掲示板」に希望条件を投稿して応募を待ちます。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 02</span>
+            <h3 class="step-title">運営による講師確認（最大1週間以内）</h3>
+            <p class="step-desc">運営が講師へ指導可否を確認し（講師返信期限：3日以内）、申込から最大1週間以内（目安3〜5日）に結果をご連絡します。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 03</span>
+            <h3 class="step-title">システム紹介料のお支払い（3日以内）</h3>
+            <p class="step-desc">マッチングが成立した場合のみ、案内メール送信から3日以内に指定の銀行口座へ紹介料3,000円（税込）をお振込みいただきます。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 04</span>
+            <h3 class="step-title">連絡先開示・指導開始（原則48時間以内）</h3>
+            <p class="step-desc">ご入金確認後、原則48時間以内に双方へ連絡先（メールアドレス）を開示します。初回面談ですり合わせを行い、指導スタートです。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-ice">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">FAQ</span>
+          <h2 class="section-title">よくある質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span><span class="faq-q-prefix en-font">Q.</span>紹介料3,000円（税込）以外にお金はかかりますか？</span>
+              <span class="faq-icon">＋</span>
+            </button>
+            <div class="faq-a">
+              当サイトへお支払いいただく費用は、連絡先開示時のシステム紹介料3,000円（税込）のみです。その後の授業料や交通費（対面の場合）は、講師とご家庭の間で直接お支払いいただきます（銀行振込時の振込手数料はお客様ご負担となります）。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span><span class="faq-q-prefix en-font">Q.</span>受験校がまだ決まっていなくても申し込めますか？</span>
+              <span class="faq-icon">＋</span>
+            </button>
+            <div class="faq-a">
+              はい、可能です。志望校がまだ決まっていない方はもちろん、<strong>中学生や高校1・2年生のうちから「実際の大学生活や学部での学びについてリアルな話を聞きたい」「総合型選抜がどんな入試方式か早めに相談したい」といった使い方</strong>でも大歓迎です。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span><span class="faq-q-prefix en-font">Q.</span>大学生の在籍確認はどのように行っていますか？</span>
+              <span class="faq-icon">＋</span>
+            </button>
+            <div class="faq-a">
+              大学発行のメールアドレス（<code>.ac.jp</code> 等）を登録・確認できた講師には「大学メール確認済」バッジを表示しています。また、すべての講師に対し、初回面談時に生徒・保護者側から学生証の提示を求められた場合は応じるよう規約で定めています。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span><span class="faq-q-prefix en-font">Q.</span>連絡先交換後に連絡がつかない場合、返金はありますか？</span>
+              <span class="faq-icon">＋</span>
+            </button>
+            <div class="faq-a">
+              サービスの性質上、連絡先開示後の返金は原則として承っておりません。ただし、<strong>連絡先開示後72時間以上経過しても講師と一切連絡がつかない場合</strong>で、かつ<strong>連絡先開示メールの送信から7日以内に運営へご連絡いただいた場合</strong>に限り、全額返金いたします。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2: TUTORS DIRECTORY (講師一覧を探す)
+       ========================================================= -->
+  <main id="view-tutors" class="page-view">
+    <section class="page-banner">
+      <div class="container page-banner-top">
+        <div>
+          <span class="section-en en-font">TUTOR DIRECTORY</span>
+          <h1 class="section-title">登録講師一覧を探す</h1>
+          <p class="section-subtitle">気になる講師の「番号をコピー」して、オファーフォームから無料で申し込めます。</p>
+        </div>
+        <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfqHYgA3UNp_oOqbfEUr1weJ_Kq7_VCQIPn8MGiSMJKDF1SNg/viewform" target="_blank" rel="noopener noreferrer">講師オファーフォームを開く ↗</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="filter-box">
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="tutorKeyword">キーワード（大学・学部・PR等）</label>
+            <input type="text" id="tutorKeyword" placeholder="例：慶應、建築、探究、小論文" oninput="renderTutors()" />
+          </div>
+          <div class="filter-field">
+            <label for="tutorAdmission">合格した入試方式</label>
+            <select id="tutorAdmission" onchange="renderTutors()">
+              <option value="">すべて</option>
+              <option value="総合型選抜">総合型選抜（AO入試）</option>
+              <option value="学校推薦型選抜">学校推薦型選抜（公募・指定校）</option>
+              <option value="帰国生">帰国生・特別入試</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="tutorSubject">指導可能な対策内容</label>
+            <select id="tutorSubject" onchange="renderTutors()">
+              <option value="">すべて</option>
+              <option value="志望理由書">志望理由書・自己推薦書</option>
+              <option value="探究">探究活動・活動報告書</option>
+              <option value="小論文">小論文</option>
+              <option value="面接">面接・口頭試問</option>
+              <option value="プレゼン">プレゼン・グループディスカッション</option>
+              <option value="大学生活">大学生活・進路相談</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="tutorFormat">指導形式</label>
+            <select id="tutorFormat" onchange="renderTutors()">
+              <option value="">すべて</option>
+              <option value="オンライン">オンライン対応可</option>
+              <option value="対面">対面対応可</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-bar">
+        <div id="tutorCountText">読み込み中...</div>
+        <div id="tutorSampleBadge" style="display:none;" class="sample-notice">
+          ※現在公開中の講師が0件のため、表示見本（サンプル）を表示しています
+        </div>
+      </div>
+
+      <div id="tutorsContainer" class="cards-grid"></div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       VIEW 3: STUDENT BOARD (生徒募集掲示板)
+       ========================================================= -->
+  <main id="view-board" class="page-view">
+    <section class="page-banner">
+      <div class="container page-banner-top">
+        <div>
+          <span class="section-en en-font">STUDENT BOARD</span>
+          <h1 class="section-title">生徒募集掲示板</h1>
+          <p class="section-subtitle">希望条件に合う先生からの応募を待てます。投稿は無料・匿名で掲載されます。</p>
+        </div>
+        <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFVX8NuJV5s3ydJYfPwN47HySS2WStWdua_PdCj-i8zWMiyg/viewform" target="_blank" rel="noopener noreferrer">無料で募集を投稿する ↗</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="filter-box">
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="boardKeyword">キーワード（志望校・相談内容）</label>
+            <input type="text" id="boardKeyword" placeholder="例：早稲田、法学部、面接対策" oninput="renderStudents()" />
+          </div>
+          <div class="filter-field">
+            <label for="boardGrade">生徒の現在の学年</label>
+            <select id="boardGrade" onchange="renderStudents()">
+              <option value="">すべて</option>
+              <option value="高3">高校3年生</option>
+              <option value="高2">高校2年生</option>
+              <option value="高1">高校1年生</option>
+              <option value="中学">中学生</option>
+              <option value="既卒">既卒生</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="boardSubject">対策したい内容</label>
+            <select id="boardSubject" onchange="renderStudents()">
+              <option value="">すべて</option>
+              <option value="志望理由書">志望理由書・自己推薦書</option>
+              <option value="探究">探究活動・活動報告書</option>
+              <option value="小論文">小論文</option>
+              <option value="面接">面接・口頭試問</option>
+              <option value="プレゼン">プレゼン・グループディスカッション</option>
+              <option value="相談">進路・大学生活相談</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="boardFormat">希望する指導形式</label>
+            <select id="boardFormat" onchange="renderStudents()">
+              <option value="">すべて</option>
+              <option value="オンライン">オンライン</option>
+              <option value="対面">対面</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-bar">
+        <div id="studentCountText">読み込み中...</div>
+        <div id="studentSampleBadge" style="display:none;" class="sample-notice">
+          ※現在公開中の募集が0件のため、表示見本（サンプル）を表示しています
+        </div>
+      </div>
+
+      <div id="studentsContainer" class="cards-grid"></div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       VIEW 4: FOR TUTORS (大学生講師の方へ)
+       ========================================================= -->
+  <main id="view-for-tutors" class="page-view">
+    <section class="hero">
+      <div class="container">
+        <div style="max-width: 780px;">
+          <div class="hero-eyebrow">FOR UNIVERSITY STUDENTS｜大学生講師募集</div>
+          <h1 class="hero-title">
+            あなたの<span class="highlight">「総合型選抜の合格体験」</span>が、<br />
+            そのまま後輩の力とあなたの収入になる。
+          </h1>
+          <p class="hero-desc">
+            志望理由書の書き方、探究の進め方、面接のコツなど、あなたが受験生時代に培った経験を活かしませんか？登録・掲載・生徒への応募はすべて無料。自分で設定した時給を100%受け取れます。
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScJcP1BPcHXszrhCYuJ_P16rlbGJeMvjz_xTl23TxFffqwBOQ/viewform" target="_blank" rel="noopener noreferrer">無料で講師登録する（約3分） ↗</a>
+            <button class="btn-secondary" onclick="navigateTo('board')">生徒募集掲示板を見る →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">MERITS FOR TUTORS</span>
+          <h2 class="section-title">大学生講師として登録する4つのメリット</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-num en-font">MERIT 01</span>
+            <h3 class="feature-title">授業料の中抜きゼロ（100%自分の収入）</h3>
+            <p class="feature-text">
+              一般的な家庭教師バイトや塾と違い、運営が授業料からマージンを引くことは一切ありません。自分で設定した時給（目安：2,000円〜4,000円以上）を生徒（保護者）から直接受け取れます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num en-font">MERIT 02</span>
+            <h3 class="feature-title">登録・掲載・生徒への応募まですべて完全無料</h3>
+            <p class="feature-text">
+              講師側からシステム利用料や登録料をいただくことは一切ありません。リスクゼロでプロフィールを公開し、生徒からのオファーを待つことができます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num en-font">MERIT 03</span>
+            <h3 class="feature-title">「同じ大学・学部を目指す後輩」にピンポイント指導</h3>
+            <p class="feature-text">
+              自分が突破した入試方式・学部の志望者からオファーが届くため、過去の受験経験や現在の大学生活の知識をそのまま活かして無理なく指導できます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-num en-font">MERIT 04</span>
+            <h3 class="feature-title">オンライン中心・単発や添削のみなど柔軟に働ける</h3>
+            <p class="feature-text">
+              対面だけでなくオンライン指導（Zoom等）にも対応できるため、大学の授業・研究・サークルと両立しながらスキマ時間で活動できます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ice">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en en-font">TUTOR FLOW</span>
+          <h2 class="section-title">講師登録〜指導開始までの流れ</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 01</span>
+            <h3 class="step-title">講師プロフィールを無料登録</h3>
+            <p class="step-desc">フォームから合格実績や指導可能な対策内容、希望時給を入力します（大学メール <code>.ac.jp</code> 入力で「大学メール確認済」バッジが付与されます）。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 02</span>
+            <h3 class="step-title">審査完了・講師番号の発行</h3>
+            <p class="step-desc">運営にて内容を確認後、メールで「講師番号（例：<code>T-00001</code>）」をお知らせし、サイトにプロフィールを公開します。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 03</span>
+            <h3 class="step-title">オファー受信 ＆ 掲示板へ応募</h3>
+            <p class="step-desc">生徒からのオファー打診または掲示板応募後の最終確認メールが届いたら、<strong>3日以内</strong>に引き受け可否をご返信ください。</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge en-font">STEP 04</span>
+            <h3 class="step-title">契約成立・連絡先開示・指導開始</h3>
+            <p class="step-desc">生徒側のお支払い確認後、原則48時間以内に契約成立の正式通知と生徒の連絡先をお送りします。生徒からの初回連絡をお待ちください。</p>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:40px;">
+          <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScJcP1BPcHXszrhCYuJ_P16rlbGJeMvjz_xTl23TxFffqwBOQ/viewform" target="_blank" rel="noopener noreferrer">無料で講師登録する（約3分） ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       VIEW 5: LEGAL & TOKUSHOHO (利用規約・特定商取引法に基づく表記)
+       ========================================================= -->
+  <main id="view-legal" class="page-view">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-en en-font">TERMS &amp; LEGAL</span>
+        <h1 class="section-title">利用規約・免責事項・特定商取引法に基づく表記</h1>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="legal-box">
+        <h2 class="legal-section-title">ご利用規約・個人契約に関する免責事項</h2>
+        <ol class="legal-list">
+          <li><strong>サービスの性質：</strong>「先輩マッチ」（以下「当サービス」）は、総合型選抜・推薦入試の指導を希望する生徒・保護者と、合格経験を持つ大学生講師のマッチング機会および連絡先情報の仲介のみを提供するプラットフォームです。</li>
+          <li><strong>当事者間の直接契約・自己責任：</strong>連絡先開示後の指導契約の締結、授業料・交通費等の金額決定および授受、指導日程の管理、指導内容に関するトラブル等については、すべて講師と生徒（保護者）の当事者間の自己責任において解決するものとし、当サービス運営は一切の責任を負いません。</li>
+          <li><strong>在籍確認・学生証提示への協力義務：</strong>大学生講師は、初回面談時等に生徒または保護者から学生証の提示を求められた場合、速やかに提示して在籍確認に応じるものとします。</li>
+          <li><strong>返金保証の適用条件：</strong>連絡先開示後、相手方と72時間以上一切連絡が取れない場合で、かつ連絡先開示メールの送信から7日以内に運営（<code>senpaimatch@gmail.com</code>）へ申請いただいた場合に限り、システム紹介料を全額返金いたします。連絡開始後の相性不一致や自己都合によるキャンセルは返金対象外となります。</li>
+          <li><strong>禁止事項：</strong>虚偽の合格実績・学歴の登録、公序良俗に反する行為、その他運営が不適切と判断した投稿・登録は、事前の通知なく掲載停止・削除する場合があります。</li>
+        </ol>
+
+        <h2 class="legal-section-title">特定商取引法に基づく表記</h2>
+        <table class="tokushoho-table">
+          <tbody>
+            <tr>
+              <th>サービス名</th>
+              <td>先輩マッチ</td>
+            </tr>
+            <tr>
+              <th>運営責任者</th>
+              <td>請求があった場合、遅滞なく開示いたします。</td>
+            </tr>
+            <tr>
+              <th>所在地</th>
+              <td>請求があった場合、遅滞なく開示いたします。</td>
+            </tr>
+            <tr>
+              <th>電話番号</th>
+              <td>請求があった場合、遅滞なく開示いたします。</td>
+            </tr>
+            <tr>
+              <th>お問い合わせ先</th>
+              <td>senpaimatch@gmail.com（先輩マッチ 運営事務局）</td>
+            </tr>
+            <tr>
+              <th>販売価格</th>
+              <td>システム紹介料 1件あたり 3,000円（税込）</td>
+            </tr>
+            <tr>
+              <th>商品代金以外の必要料金</th>
+              <td>銀行振込手数料（お客様ご負担）、および連絡先開示後の講師への授業料・交通費等（講師との直接契約）</td>
+            </tr>
+            <tr>
+              <th>支払方法および支払時期</th>
+              <td>銀行振込。マッチング成立および振込先のご案内メール送信後、<strong>3日以内</strong>にお支払いください。</td>
+            </tr>
+            <tr>
+              <th>サービスの提供時期</th>
+              <td>ご入金確認後、<strong>原則48時間以内</strong>にメールにて講師（または生徒）の連絡先を開示いたします。</td>
+            </tr>
+            <tr>
+              <th>返品・キャンセルについて</th>
+              <td>サービスの性質上、連絡先開示後の返金は原則としてお受けできません。ただし、連絡先開示後<strong>72時間以上</strong>相手方と一切連絡が取れない場合で、かつ連絡先開示メールの送信から<strong>7日以内</strong>にご連絡いただいた場合に限り、全額返金いたします。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">先輩マッチ</div>
+          <p>総合型選抜・推薦入試特化の個人契約家庭教師マッチング</p>
+          <p style="margin-top:6px;">お問い合わせ：senpaimatch@gmail.com</p>
+        </div>
+
+        <div class="footer-links">
+          <button class="footer-link-btn" onclick="navigateTo('home')">トップ・仕組み</button>
+          <button class="footer-link-btn" onclick="navigateTo('tutors')">講師一覧を探す</button>
+          <button class="footer-link-btn" onclick="navigateTo('board')">生徒募集掲示板</button>
+          <button class="footer-link-btn" onclick="navigateTo('for-tutors')">大学生講師の方へ</button>
+          <button class="footer-link-btn" onclick="navigateTo('legal')">利用規約・特定商取引法に基づく表記</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 先輩マッチ All Rights Reserved.</span>
+        <span>本サービスは連絡先仲介のみを行う個人契約マッチングプラットフォームです。</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">コピーしました</div>
+
+  <script>
+    // =========================================================
+    // 設定・URL定義
+    // =========================================================
+    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbyeIphbGRnMMweqNrI-aN48ZxdRMN5tajzMCX2gGL3ul9FVvlj7uXxop7C4okUDxs7n7g/exec";
+    const FORM_TUTOR_OFFER_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfqHYgA3UNp_oOqbfEUr1weJ_Kq7_VCQIPn8MGiSMJKDF1SNg/viewform";
+    const FORM_STUDENT_APPLY_URL = "https://docs.google.com/forms/d/e/1FAIpQLSczc_8Mw6rgH7Fc-mbQWH_FBujeDVhs68CxieK2bi9WatyjSw/viewform";
+
+    // サンプルデータ（公開件数が0件の間のみ表示見本として使用）
+    const SAMPLE_TUTORS = [
+      {
+        id: "T-00001",
+        postedAt: "2026/12/12",
+        nickname: "K.N（表示見本サンプル）",
+        university: "慶應義塾大学",
+        faculty: "総合政策学部",
+        department: "総合政策学科",
+        grade: "大学2年",
+        admissionType: "総合型選抜（夏秋AO）",
+        otherUniversities: "早稲田大学 文化構想学部、上智大学 総合人間科学部",
+        subjects: "志望理由書・自己推薦書、探究活動・活動報告書、面接・口頭試問、プレゼン",
+        format: "オンライン・対面どちらも可",
+        area: "東京都渋谷区・目黒区・港区周辺、東急東横線沿線",
+        hourlyWage: "3,000円",
+        pr: "※こちらはサイト公開直後の表示見本サンプルです。\n高校時代は地域防災の探究活動を行い、慶應SFCに総合型選抜で現役合格しました。テーマの言語化から2次面接の深掘り質問対策まで、1対1で丁寧に伴走します。",
+        verified: true
+      },
+      {
+        id: "T-00002",
+        postedAt: "2026/12/12",
+        nickname: "はるか（表示見本サンプル）",
+        university: "東京科学大学",
+        faculty: "環境・社会理工学院",
+        department: "建築学系",
+        grade: "大学2年",
+        admissionType: "総合型選抜",
+        otherUniversities: "横浜国立大学 都市科学部",
+        subjects: "志望理由書・自己推薦書、小論文、面接・口頭試問、大学生活・進路相談",
+        format: "オンラインのみ",
+        area: "オンライン全国対応",
+        hourlyWage: "2,500円",
+        pr: "※こちらはサイト公開直後の表示見本サンプルです。\n理系・建築系の総合型選抜経験者です。小論文の論理構成や、面接で教授に伝わる志望動機の組み立て方を一緒に整理します。高1・高2生の進路相談も歓迎です。",
+        verified: true
+      }
+    ];
+
+    const SAMPLE_STUDENTS = [
+      {
+        id: "S-00001",
+        postedAt: "2026/12/12",
+        applicant: "保護者（表示見本サンプル）",
+        grade: "高校2年生",
+        targetUniversity: "早稲田大学 政治経済学部（または社会科学部）",
+        subjects: "志望理由書・自己推薦書、探究活動・活動報告書、進路・大学生活相談",
+        format: "オンライン希望",
+        area: "オンライン",
+        hourlyWage: "2,500円〜3,000円",
+        frequency: "月2〜4回（1回60〜90分）",
+        message: "※こちらはサイト公開直後の表示見本サンプルです。\n現在高校2年生で、来年度の総合型選抜を見据えて探究テーマの整理と志望理由書の骨子作りを相談できる先輩を探しています。実際に同じ入試方式を経験された方にお願いしたいです。"
+      },
+      {
+        id: "S-00002",
+        postedAt: "2026/12/12",
+        applicant: "生徒本人（表示見本サンプル）",
+        grade: "高校3年生",
+        targetUniversity: "上智大学 外国語学部（公募制推薦）",
+        subjects: "小論文、面接・口頭試問",
+        format: "オンライン・対面どちらも可",
+        area: "JR中央線・山手線沿線",
+        hourlyWage: "2,000円〜3,000円",
+        frequency: "週1回（単発・短期集中も相談希望）",
+        message: "※こちらはサイト公開直後の表示見本サンプルです。\n公募制推薦の学科試問（小論文）と面接の練習をしていただける先輩を探しています。本番に近い形式で模擬面接をしていただけると嬉しいです。"
+      }
+    ];
+
+    let liveTutors = [];
+    let liveStudents = [];
+    let isUsingSampleTutors = false;
+    let isUsingSampleStudents = false;
+
+    // =========================================================
+    // 画面遷移（SPAルーティング）
+    // =========================================================
+    function navigateTo(viewId) {
+      const views = ['home', 'tutors', 'board', 'for-tutors', 'legal'];
+      if (!views.includes(viewId)) viewId = 'home';
+
+      views.forEach(v => {
+        const el = document.getElementById('view-' + v);
+        if (el) el.classList.toggle('active', v === viewId);
+      });
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-nav') === viewId);
+      });
+
+      const drawer = document.getElementById('mobileDrawer');
+      if (drawer) drawer.classList.remove('open');
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + viewId);
+      }
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      if (drawer) drawer.classList.toggle('open');
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      if (item) item.classList.toggle('open');
+    }
+
+    // =========================================================
+    // 番号コピー機能（スマホ・PC両対応）
+    // =========================================================
+    function copyIdText(text, btnEl) {
+      const onSuccess = () => {
+        const orig = btnEl.textContent;
+        btnEl.textContent = 'コピー完了！';
+        btnEl.classList.add('copied');
+        showToast('「' + text + '」をコピーしました');
+        setTimeout(() => {
+          btnEl.textContent = orig;
+          btnEl.classList.remove('copied');
+        }, 2000);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
+      } else {
+        fallbackCopy(text, onSuccess);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand('copy');
+        if (callback) callback();
+      } catch (e) {
+        showToast('番号：' + text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2400);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // =========================================================
+    // GAS API データ取得＆レンダリング
+    // =========================================================
+    async function fetchSheetData() {
+      const tutorsEl = document.getElementById('tutorsContainer');
+      const studentsEl = document.getElementById('studentsContainer');
+      if (tutorsEl) tutorsEl.innerHTML = '<div class="state-box">講師データを読み込んでいます...</div>';
+      if (studentsEl) studentsEl.innerHTML = '<div class="state-box">募集データを読み込んでいます...</div>';
+
+      try {
+        const res = await fetch(GAS_API_URL, { redirect: 'follow' });
+        if (!res.ok) throw new Error('Network response error');
+        const json = await res.json();
+
+        if (Array.isArray(json.tutors) && json.tutors.length > 0) {
+          liveTutors = json.tutors;
+          isUsingSampleTutors = false;
+        } else {
+          liveTutors = SAMPLE_TUTORS;
+          isUsingSampleTutors = true;
+        }
+
+        if (Array.isArray(json.students) && json.students.length > 0) {
+          liveStudents = json.students;
+          isUsingSampleStudents = false;
+        } else {
+          liveStudents = SAMPLE_STUDENTS;
+          isUsingSampleStudents = true;
+        }
+      } catch (err) {
+        liveTutors = SAMPLE_TUTORS;
+        liveStudents = SAMPLE_STUDENTS;
+        isUsingSampleTutors = true;
+        isUsingSampleStudents = true;
+      }
+
+      renderTutors();
+      renderStudents();
+    }
+
+    function renderTutors() {
+      const container = document.getElementById('tutorsContainer');
+      const countText = document.getElementById('tutorCountText');
+      const sampleBadge = document.getElementById('tutorSampleBadge');
+      if (!container) return;
+
+      if (sampleBadge) {
+        sampleBadge.style.display = isUsingSampleTutors ? 'inline-flex' : 'none';
+      }
+
+      const kw = (document.getElementById('tutorKeyword')?.value || '').trim().toLowerCase();
+      const adm = document.getElementById('tutorAdmission')?.value || '';
+      const subj = document.getElementById('tutorSubject')?.value || '';
+      const fmt = document.getElementById('tutorFormat')?.value || '';
+
+      const filtered = liveTutors.filter(t => {
+        const blob = [
+          t.id, t.nickname, t.university, t.faculty, t.department,
+          t.grade, t.admissionType, t.otherUniversities, t.subjects, t.area, t.pr
+        ].join(' ').toLowerCase();
+
+        if (kw && !blob.includes(kw)) return false;
+        if (adm && !(t.admissionType || '').includes(adm)) return false;
+        if (subj && !(t.subjects || '').includes(subj)) return false;
+        if (fmt && !(t.format || '').includes(fmt)) return false;
+        return true;
+      });
+
+      if (countText) {
+        countText.textContent = `表示件数：${filtered.length}件（全${liveTutors.length}件中）`;
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="state-box">条件に一致する講師が見つかりませんでした。検索条件を広げてお試しください。</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(t => {
+        const subjList = (t.subjects || '').split(/[、,・\/]/).map(s => s.trim()).filter(Boolean);
+        const tagsHtml = subjList.map(s => `<span class="tag-chip">${escapeHtml(s)}</span>`).join('');
+        const verifiedHtml = t.verified ? '<span class="verified-badge">✓ 大学メール確認済</span>' : '';
+        const dateHtml = t.postedAt ? `<span class="date-badge">掲載日：${escapeHtml(t.postedAt)}</span>` : '';
+
+        return `
+          <article class="profile-card">
+            <div>
+              <div class="card-top-row">
+                <div class="id-copy-group">
+                  <span class="id-badge">${escapeHtml(t.id)}</span>
+                  <button type="button" class="copy-id-btn" onclick="copyIdText('${escapeHtml(t.id)}', this)">番号をコピー</button>
+                </div>
+                <div class="meta-badges">
+                  ${verifiedHtml}
+                  ${dateHtml}
+                </div>
+              </div>
+
+              <h2 class="card-heading">${escapeHtml(t.university)} ${escapeHtml(t.faculty)} ${escapeHtml(t.department)}</h2>
+              <div class="card-sub-heading">${escapeHtml(t.nickname)}（${escapeHtml(t.grade)}）｜${escapeHtml(t.admissionType)}</div>
+
+              <div class="card-specs">
+                <div class="spec-row">
+                  <span class="spec-label">希望時給</span>
+                  <span class="spec-val">${escapeHtml(t.hourlyWage || '要相談')}</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">指導形式</span>
+                  <span class="spec-val">${escapeHtml(t.format || '-')}</span>
+                </div>
+                ${t.area ? `
+                <div class="spec-row">
+                  <span class="spec-label">対応エリア</span>
+                  <span class="spec-val">${escapeHtml(t.area)}</span>
+                </div>` : ''}
+                ${t.otherUniversities ? `
+                <div class="spec-row">
+                  <span class="spec-label">併願合格校</span>
+                  <span class="spec-val">${escapeHtml(t.otherUniversities)}</span>
+                </div>` : ''}
+              </div>
+
+              ${tagsHtml ? `<div class="tags-wrap">${tagsHtml}</div>` : ''}
+              <p class="card-pr">${escapeHtml(t.pr)}</p>
+            </div>
+
+            <div>
+              <a class="card-action-link" href="${FORM_TUTOR_OFFER_URL}" target="_blank" rel="noopener noreferrer">
+                この講師にオファーする（無料・フォームへ） ↗
+              </a>
+              <div class="card-action-hint">※上の「番号をコピー」を押してからフォームへ進むと入力がスムーズです</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderStudents() {
+      const container = document.getElementById('studentsContainer');
+      const countText = document.getElementById('studentCountText');
+      const sampleBadge = document.getElementById('studentSampleBadge');
+      if (!container) return;
+
+      if (sampleBadge) {
+        sampleBadge.style.display = isUsingSampleStudents ? 'inline-flex' : 'none';
+      }
+
+      const kw = (document.getElementById('boardKeyword')?.value || '').trim().toLowerCase();
+      const grd = document.getElementById('boardGrade')?.value || '';
+      const subj = document.getElementById('boardSubject')?.value || '';
+      const fmt = document.getElementById('boardFormat')?.value || '';
+
+      const filtered = liveStudents.filter(s => {
+        const blob = [
+          s.id, s.applicant, s.grade, s.targetUniversity,
+          s.subjects, s.format, s.area, s.message
+        ].join(' ').toLowerCase();
+
+        if (kw && !blob.includes(kw)) return false;
+        if (grd && !(s.grade || '').includes(grd)) return false;
+        if (subj && !(s.subjects || '').includes(subj)) return false;
+        if (fmt && !(s.format || '').includes(fmt)) return false;
+        return true;
+      });
+
+      if (countText) {
+        countText.textContent = `表示件数：${filtered.length}件（全${liveStudents.length}件中）`;
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="state-box">条件に一致する募集が見つかりませんでした。検索条件を広げてお試しください。</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(s => {
+        const subjList = (s.subjects || '').split(/[、,・\/]/).map(x => x.trim()).filter(Boolean);
+        const tagsHtml = subjList.map(x => `<span class="tag-chip">${escapeHtml(x)}</span>`).join('');
+        const dateHtml = s.postedAt ? `<span class="date-badge">掲載日：${escapeHtml(s.postedAt)}</span>` : '';
+
+        return `
+          <article class="profile-card">
+            <div>
+              <div class="card-top-row">
+                <div class="id-copy-group">
+                  <span class="id-badge">${escapeHtml(s.id)}</span>
+                  <button type="button" class="copy-id-btn" onclick="copyIdText('${escapeHtml(s.id)}', this)">番号をコピー</button>
+                </div>
+                <div class="meta-badges">
+                  ${dateHtml}
+                </div>
+              </div>
+
+              <h2 class="card-heading">${escapeHtml(s.targetUniversity || '志望校相談中')}</h2>
+              <div class="card-sub-heading">対象：${escapeHtml(s.grade)}（申込者：${escapeHtml(s.applicant)}）</div>
+
+              <div class="card-specs">
+                <div class="spec-row">
+                  <span class="spec-label">希望時給</span>
+                  <span class="spec-val">${escapeHtml(s.hourlyWage || '要相談')}</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">指導形式</span>
+                  <span class="spec-val">${escapeHtml(s.format || '-')}</span>
+                </div>
+                ${s.area ? `
+                <div class="spec-row">
+                  <span class="spec-label">希望エリア</span>
+                  <span class="spec-val">${escapeHtml(s.area)}</span>
+                </div>` : ''}
+                ${s.frequency ? `
+                <div class="spec-row">
+                  <span class="spec-label">希望頻度</span>
+                  <span class="spec-val">${escapeHtml(s.frequency)}</span>
+                </div>` : ''}
+              </div>
+
+              ${tagsHtml ? `<div class="tags-wrap">${tagsHtml}</div>` : ''}
+              <p class="card-pr">${escapeHtml(s.message)}</p>
+            </div>
+
+            <div>
+              <a class="card-action-link" href="${FORM_STUDENT_APPLY_URL}" target="_blank" rel="noopener noreferrer">
+                この生徒に応募する（講師用・フォームへ） ↗
+              </a>
+              <div class="card-action-hint">※募集番号とご自身の講師番号（T-00001等）をご用意ください</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // 初期表示処理
+    window.addEventListener('DOMContentLoaded', () => {
+      const initialHash = window.location.hash.replace('#', '');
+      if (initialHash) navigateTo(initialHash);
+      fetchSheetData();
+    });
+  </script>
+</body>
+</html>
