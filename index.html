@@ -1981,6 +1981,26 @@
                   <span class="spec-label">出身高校</span>
                   <span class="spec-val">${escapeHtml(t.highSchool)}</span>
                 </div>` : ''}
+                ${t.admissionYear ? `
+                <div class="spec-row">
+                  <span class="spec-label">合格年度</span>
+                  <span class="spec-val">${escapeHtml(t.admissionYear)}</span>
+                </div>` : ''}
+                ${t.showDocuments ? `
+                <div class="spec-row">
+                  <span class="spec-label">現物提示</span>
+                  <span class="spec-val">${escapeHtml(t.showDocuments)}</span>
+                </div>` : ''}
+                ${t.availability ? `
+                <div class="spec-row">
+                  <span class="spec-label">対応時間帯</span>
+                  <span class="spec-val">${escapeHtml(t.availability)}</span>
+                </div>` : ''}
+                ${t.experience ? `
+                <div class="spec-row">
+                  <span class="spec-label">指導経験</span>
+                  <span class="spec-val">${escapeHtml(t.experience)}</span>
+                </div>` : ''}
                 ${t.otherUniversities ? `
                 <div class="spec-row">
                   <span class="spec-label">併願合格校</span>
