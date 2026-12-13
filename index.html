@@ -1976,6 +1976,11 @@
                   <span class="spec-label">対応エリア</span>
                   <span class="spec-val">${escapeHtml(t.area)}</span>
                 </div>` : ''}
+                ${t.highSchool ? `
+                <div class="spec-row">
+                  <span class="spec-label">出身高校</span>
+                  <span class="spec-val">${escapeHtml(t.highSchool)}</span>
+                </div>` : ''}
                 ${t.otherUniversities ? `
                 <div class="spec-row">
                   <span class="spec-label">併願合格校</span>
